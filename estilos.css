@@ -1,0 +1,295 @@
+/* Estilos ligeros para mejorar la lectura — Luz del Pacífico */
+
+:root {
+  color-scheme: light;
+  --fondo: #fafaf8;
+  --superficie: #f2f5f2;
+  --texto: #1f2937;
+  --texto-suave: #4b5563;
+  --verde: #1b5e43;
+  --ambar: #b45309;
+  --borde: #d1d5db;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--texto);
+  background-color: var(--fondo);
+}
+
+header,
+main,
+footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+header {
+  border-bottom: 2px solid var(--verde);
+}
+
+header > div {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+header p {
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+
+a {
+  color: var(--verde);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--ambar);
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  color: var(--verde);
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin-top: 0.5rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--borde);
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-top: 1.25rem;
+}
+
+section {
+  margin-bottom: 1.5rem;
+}
+
+article {
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+  background-color: var(--superficie);
+  border-left: 3px solid var(--ambar);
+}
+
+aside {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+}
+
+aside h2 {
+  margin-top: 0;
+}
+
+figure {
+  margin: 1.25rem 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+iframe {
+  max-width: 100%;
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+}
+
+figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1rem;
+}
+
+dt {
+  font-weight: 600;
+}
+
+dd {
+  margin: 0;
+}
+
+progress,
+meter {
+  width: 100%;
+  max-width: 320px;
+  height: 1.1rem;
+  vertical-align: middle;
+  accent-color: var(--verde);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+th,
+td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--borde);
+  vertical-align: top;
+}
+
+thead,
+tfoot {
+  background-color: var(--superficie);
+}
+
+fieldset {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+}
+
+legend {
+  font-weight: 700;
+  color: var(--verde);
+  padding: 0 0.35rem;
+}
+
+form p {
+  margin: 0.85rem 0;
+}
+
+label {
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin-top: 0.25rem;
+  padding: 0.45rem 0.6rem;
+  font: inherit;
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+  background-color: #ffffff;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--verde);
+}
+
+button {
+  padding: 0.55rem 1.1rem;
+  margin-right: 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--verde);
+  border: 1px solid var(--verde);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type="reset"] {
+  color: var(--verde);
+  background-color: transparent;
+}
+
+button:hover,
+button:focus-visible {
+  opacity: 0.9;
+}
+
+details {
+  margin: 0.6rem 0;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+}
+
+summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 2rem;
+  border-top: 1px solid var(--borde);
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+address {
+  font-style: normal;
+  margin: 0.75rem 0;
+}
+
+@media (max-width: 640px) {
+  dl {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}

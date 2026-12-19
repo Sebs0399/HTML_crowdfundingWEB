@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Realiza tu aportación, donación altruista o reserva de recompensa para llevar educación y energía solar al Chocó Pacífico colombiano.">
+  <title>Aporta al proyecto | Luz del Pacífico</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <div>
+      <img src="imagenes/emblema-sol.svg" alt="" width="48" height="48">
+      <p><strong>ImpulsaComún</strong> — Plataforma de micromecenazgo comunitario</p>
+    </div>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyecto.html">El proyecto</a></li>
+        <li><a href="aporta.html" aria-current="page">Aporta</a></li>
+        <li><a href="proponer.html">Proponer proyecto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Aporta a Luz del Pacífico</h1>
+
+    <section id="resumen-aporta">
+      <h2>Cada contribución lleva luz y aprendizaje al Chocó</h2>
+      <p>
+        Puedes participar con una donación altruista desde 5 €, elegir una recompensa física
+        o digital, o sumarte a la edición con royalties simbólicos. Si deseas comparar los
+        niveles antes de decidir, revisa la
+        <a href="proyecto.html#recompensas">tabla de recompensas</a>.
+      </p>
+      <p>
+        <label for="progreso-aporta">Progreso actual de la campaña:</label>
+        <progress id="progreso-aporta" value="16750" max="25000">67 %</progress>
+        <span>16.750 € de 25.000 € (faltan 8.250 €)</span>
+      </p>
+    </section>
+
+    <section id="formulario-aportacion">
+      <h2>Formulario de aportación</h2>
+      <p>Los campos marcados con asterisco (*) son obligatorios.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Datos de la persona mecenas</legend>
+
+          <p>
+            <label for="nombre">Nombre y apellidos *</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              required
+              minlength="3"
+              maxlength="80"
+              autocomplete="name"
+              placeholder="Ej.: Camila Mosquera Mena"
+            >
+          </p>
+
+          <p>
+            <label for="email">Correo electrónico *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              maxlength="120"
+              autocomplete="email"
+              placeholder="camila@ejemplo.co"
+            >
+          </p>
+
+          <p>
+            <label for="telefono">Teléfono de contacto (opcional)</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              pattern="[+]?[0-9 ]{9,15}"
+              autocomplete="tel"
+              placeholder="+57 310 123 4567"
+              title="Introduce entre 9 y 15 dígitos; puedes incluir espacios y el prefijo +"
+            >
+          </p>
+
+          <p>
+            <label for="codigo-postal">Código postal *</label>
+            <input
+              type="text"
+              id="codigo-postal"
+              name="codigo_postal"
+              required
+              pattern="[0-9]{5,6}"
+              inputmode="numeric"
+              autocomplete="postal-code"
+              placeholder="276050"
+              title="Introduce un código postal válido de 5 o 6 dígitos"
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Modalidad de micromecenazgo *</legend>
+
+          <p>
+            <input type="radio" id="mod-donacion" name="modalidad" value="donacion" required>
+            <label for="mod-donacion">Donación altruista (sin recompensa física)</label>
+          </p>
+          <p>
+            <input type="radio" id="mod-recompensa" name="modalidad" value="recompensa" checked>
+            <label for="mod-recompensa">Aportación con recompensa</label>
+          </p>
+          <p>
+            <input type="radio" id="mod-royalties" name="modalidad" value="royalties">
+            <label for="mod-royalties">Participación con royalties simbólicos</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Selección de recompensa e importe</legend>
+
+          <p>
+            <label for="recompensa">Nivel de aportación o recompensa *</label>
+            <select id="recompensa" name="recompensa" required>
+              <option value="">Selecciona una opción</option>
+              <optgroup label="Donaciones">
+                <option value="semilla-5">Semilla educativa — Sin recompensa física (desde 5 €)</option>
+              </optgroup>
+              <optgroup label="Recompensas">
+                <option value="marcapaginas-20">Marcapáginas de la selva (20 €)</option>
+                <option value="cuaderno-35" selected>Cuaderno ilustrado del Pacífico (35 €)</option>
+                <option value="pack-60">Pack educativo completo (60 €)</option>
+                <option value="taller-120">Taller solar comunitario (120 €)</option>
+              </optgroup>
+              <optgroup label="Royalties simbólicos">
+                <option value="royalties-250">Edición con royalties (250 €)</option>
+              </optgroup>
+            </select>
+          </p>
+
+          <p>
+            <label for="importe">Importe de la aportación (€) *</label>
+            <input
+              type="number"
+              id="importe"
+              name="importe"
+              required
+              min="5"
+              max="5000"
+              step="1"
+              value="35"
+            >
+          </p>
+
+          <p>
+            <label for="unidades">Número de unidades *</label>
+            <input
+              type="number"
+              id="unidades"
+              name="unidades"
+              required
+              min="1"
+              max="10"
+              step="1"
+              value="1"
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Mensaje y preferencias</legend>
+
+          <p>
+            <label for="mensaje">Mensaje de apoyo para las comunidades del Chocó (opcional)</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="4"
+              cols="50"
+              maxlength="500"
+              placeholder="Escribe unas palabras de ánimo para los estudiantes y docentes..."
+            ></textarea>
+          </p>
+
+          <p>
+            <input type="checkbox" id="anonimo" name="anonimo" value="si">
+            <label for="anonimo">Prefiero que mi nombre no aparezca públicamente en el muro de mecenas.</label>
+          </p>
+
+          <p>
+            <input type="checkbox" id="novedades" name="novedades" value="si">
+            <label for="novedades">Quiero recibir novedades sobre la instalación del aula solar y los talleres.</label>
+          </p>
+
+          <p>
+            <input type="checkbox" id="privacidad" name="privacidad" value="aceptada" required>
+            <label for="privacidad">He leído y acepto las condiciones de participación y protección de datos. *</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Confirmar aportación</button>
+          <button type="reset">Limpiar formulario</button>
+        </p>
+      </form>
+    </section>
+
+    <aside>
+      <h2>Preguntas frecuentes</h2>
+
+      <details>
+        <summary>¿Cuándo se realiza el cargo de mi aportación?</summary>
+        <p>
+          La aportación solo se hace efectiva si la campaña alcanza al menos el 100 % de la
+          meta antes del 6 de enero de 2027. En esta versión HTML no se procesan pagos reales.
+        </p>
+      </details>
+
+      <details>
+        <summary>¿Cómo llegan los recursos hasta Nuquí, Chocó?</summary>
+        <p>
+          El traslado se coordina por vía marítima desde Buenaventura con proveedores locales
+          y acompañamiento de la junta educativa comunitaria.
+        </p>
+      </details>
+
+      <details>
+        <summary>¿Cómo funcionan los royalties simbólicos?</summary>
+        <p>
+          Las personas que elijan el nivel de 250 € reciben un informe anual con las ventas
+          netas de las cartillas educativas sobre energía solar y biodiversidad, además de un
+          retorno simbólico del 2 %.
+        </p>
+      </details>
+
+      <p>
+        ¿Prefieres impulsar una nueva iniciativa en el Pacífico?
+        <a href="proponer.html">Envía tu propuesta de proyecto</a>.
+      </p>
+    </aside>
+  </main>
+
+  <footer>
+    <nav aria-label="Enlaces del pie de página">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyecto.html">El proyecto</a></li>
+        <li><a href="aporta.html">Aporta</a></li>
+        <li><a href="proponer.html">Proponer proyecto</a></li>
+      </ul>
+    </nav>
+    <address>
+      Fundación Luz del Pacífico · Carrera 3 # 4-18, Barrio El Carmelo · 276050 Nuquí, Chocó, Colombia ·
+      Correo: <a href="mailto:hola@luzdelpacifico.example">hola@luzdelpacifico.example</a>
+    </address>
+    <p>&copy; 2026 ImpulsaComún — Luz del Pacífico. Proyecto académico en HTML5 puro.</p>
+  </footer>
+</body>
+</html>

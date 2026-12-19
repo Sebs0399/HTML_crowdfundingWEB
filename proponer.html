@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Propón una nueva iniciativa educativa, energética o comunitaria para el Chocó Pacífico y otras regiones de Colombia en ImpulsaComún.">
+  <title>Proponer un proyecto | ImpulsaComún</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <div>
+      <img src="imagenes/emblema-sol.svg" alt="" width="48" height="48">
+      <p><strong>ImpulsaComún</strong> — Plataforma de micromecenazgo comunitario</p>
+    </div>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyecto.html">El proyecto</a></li>
+        <li><a href="aporta.html">Aporta</a></li>
+        <li><a href="proponer.html" aria-current="page">Proponer proyecto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Propón tu propio proyecto comunitario</h1>
+
+    <section id="introduccion-propuesta">
+      <h2>Impulsa educación y energía limpia en tu territorio</h2>
+      <p>
+        En <strong>ImpulsaComún</strong> apoyamos iniciativas educativas, energéticas,
+        culturales y de economía social lideradas por consejos comunitarios, asociaciones,
+        escuelas rurales o colectivos juveniles del Chocó Pacífico y otras regiones.
+        Cuéntanos tu propuesta y nuestro equipo revisará su viabilidad.
+      </p>
+    </section>
+
+    <section id="formulario-propuesta">
+      <h2>Formulario de presentación de proyecto</h2>
+      <p>Los campos marcados con asterisco (*) son obligatorios.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Datos de la persona o entidad promotora</legend>
+
+          <p>
+            <label for="promotor-nombre">Nombre del responsable, consejo o asociación *</label>
+            <input
+              type="text"
+              id="promotor-nombre"
+              name="promotor_nombre"
+              required
+              minlength="3"
+              maxlength="100"
+              placeholder="Ej.: Consejo Comunitario Río Joví"
+            >
+          </p>
+
+          <p>
+            <label for="promotor-email">Correo electrónico de contacto *</label>
+            <input
+              type="email"
+              id="promotor-email"
+              name="promotor_email"
+              required
+              maxlength="120"
+              placeholder="contacto@comunidad.co"
+            >
+          </p>
+
+          <p>
+            <label for="promotor-tel">Teléfono (opcional)</label>
+            <input
+              type="tel"
+              id="promotor-tel"
+              name="promotor_tel"
+              pattern="[+]?[0-9 ]{9,15}"
+              placeholder="+57 312 345 6789"
+              title="Introduce entre 9 y 15 dígitos; puedes incluir espacios y el prefijo +"
+            >
+          </p>
+
+          <p>
+            <label for="promotor-web">Página web o dossier en línea (opcional)</label>
+            <input
+              type="url"
+              id="promotor-web"
+              name="promotor_web"
+              placeholder="https://ejemplo.co/proyecto"
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Descripción de la iniciativa</legend>
+
+          <p>
+            <label for="titulo-proyecto">Título del proyecto *</label>
+            <input
+              type="text"
+              id="titulo-proyecto"
+              name="titulo_proyecto"
+              required
+              minlength="5"
+              maxlength="100"
+              placeholder="Ej.: Sala informática solar en Bahía Solano"
+            >
+          </p>
+
+          <p>
+            <label for="categoria">Categoría *</label>
+            <select id="categoria" name="categoria" required>
+              <option value="">Selecciona una categoría</option>
+              <option value="educacion">Educación y alfabetización digital</option>
+              <option value="energia">Energía solar y acceso eléctrico</option>
+              <option value="conectividad">Conectividad comunitaria</option>
+              <option value="cultura">Cultura y memoria oral del Pacífico</option>
+              <option value="accion-social">Soberanía alimentaria y acción social</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="descripcion">Resumen ejecutivo del proyecto *</label>
+            <textarea
+              id="descripcion"
+              name="descripcion"
+              rows="5"
+              cols="50"
+              required
+              minlength="40"
+              maxlength="1000"
+              placeholder="Describe la comunidad beneficiada, el reto educativo o energético y cómo se usarán los fondos..."
+            ></textarea>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Financiación y calendario estimado</legend>
+
+          <p>
+            <label for="meta-euros">Meta económica solicitada (€) *</label>
+            <input
+              type="number"
+              id="meta-euros"
+              name="meta_euros"
+              required
+              min="500"
+              max="100000"
+              step="50"
+              placeholder="15000"
+            >
+          </p>
+
+          <p>
+            <label for="fecha-inicio">Fecha estimada de inicio *</label>
+            <input
+              type="date"
+              id="fecha-inicio"
+              name="fecha_inicio"
+              required
+              min="2027-01-01"
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Modelo principal de micromecenazgo *</legend>
+          <p>
+            <input type="radio" id="prop-donaciones" name="modelo_proyecto" value="donaciones" required>
+            <label for="prop-donaciones">De donaciones</label>
+          </p>
+          <p>
+            <input type="radio" id="prop-recompensas" name="modelo_proyecto" value="recompensas">
+            <label for="prop-recompensas">De recompensas</label>
+          </p>
+          <p>
+            <input type="radio" id="prop-royalties" name="modelo_proyecto" value="royalties">
+            <label for="prop-royalties">De royalties</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Confirmación</legend>
+          <p>
+            <input type="checkbox" id="bases" name="bases" value="aceptadas" required>
+            <label for="bases">Declaro que la información es veraz y acepto las bases de evaluación de ImpulsaComún. *</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Enviar propuesta</button>
+          <button type="reset">Borrar borrador</button>
+        </p>
+      </form>
+    </section>
+
+    <aside>
+      <h2>Criterios de valoración</h2>
+      <ul>
+        <li>Impacto educativo, energético y social medible en la comunidad.</li>
+        <li>Apropiación local y capacitación para el mantenimiento a largo plazo.</li>
+        <li>Presupuesto realista, logística clara y transparencia financiera.</li>
+        <li>Respeto por el ecosistema y la cultura del territorio.</li>
+      </ul>
+      <p>
+        ¿Buscas inspiración? Revisa cómo estructuramos nuestra campaña destacada en
+        <a href="proyecto.html">la página de Luz del Pacífico</a>.
+      </p>
+    </aside>
+  </main>
+
+  <footer>
+    <nav aria-label="Enlaces del pie de página">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyecto.html">El proyecto</a></li>
+        <li><a href="aporta.html">Aporta</a></li>
+        <li><a href="proponer.html">Proponer proyecto</a></li>
+      </ul>
+    </nav>
+    <address>
+      Fundación Luz del Pacífico · Carrera 3 # 4-18, Barrio El Carmelo · 276050 Nuquí, Chocó, Colombia ·
+      Correo: <a href="mailto:hola@luzdelpacifico.example">hola@luzdelpacifico.example</a>
+    </address>
+    <p>&copy; 2026 ImpulsaComún — Luz del Pacífico. Proyecto académico en HTML5 puro.</p>
+  </footer>
+</body>
+</html>
