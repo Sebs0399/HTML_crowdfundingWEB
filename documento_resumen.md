@@ -2,6 +2,8 @@
 
 > **Nota para la entrega:** Este documento sirve como base técnica y transparente del trabajo realizado. Conviene revisarlo y añadir cualquier reflexión o experiencia personal antes de la entrega final.
 
+**Sitio publicado en Netlify:** https://crowdfundingsebas.netlify.app/
+
 ## 1. Objetivos de la web
 
 ### Propósito comunicativo y social
@@ -19,7 +21,7 @@ La web busca cumplir tres funciones clave de una plataforma real de micromecenaz
 - Organizaciones locales, docentes o consejos comunitarios interesados en postular una nueva campaña.
 
 ### Objetivo técnico de esta unidad
-Construir una **arquitectura HTML5 semántica, accesible y válida sin CSS ni JavaScript**, preparada para que en la siguiente unidad se apliquen estilos CSS sobre una base limpia, sin etiquetas presentacionales ni atributos obsoletos.
+Construir una **arquitectura HTML5 semántica, accesible y válida sin JavaScript**, acompañada únicamente de una hoja de estilos externa ligera (`estilos.css`) para facilitar la lectura sin alterar el marcado ni añadir clases innecesarias. Esto deja una base limpia, sin etiquetas presentacionales ni atributos obsoletos, lista para ampliarse en la unidad de CSS.
 
 ---
 
@@ -52,6 +54,7 @@ flowchart TD
 | `proyecto.html` | Página HTML | Historia y objetivos, metas parciales (`<meter>`), tabla de recompensas, hoja de ruta, equipo, galería y mapa interactivo (`<iframe>`). |
 | `aporta.html` | Página HTML | Formulario accesible de aportación con validación nativa y preguntas frecuentes. |
 | `proponer.html` | Página HTML | Formulario complementario para proponer nuevas campañas comunitarias. |
+| `estilos.css` | Hoja de estilos | Estilos mínimos externos orientados a la lectura (tipografía, espaciado, contraste y ajuste básico en móvil). |
 | `imagenes/biblioteca-solar-hero.jpg` | Imagen (`1344×756`) | Fotografía conceptual del aula solar elevada en el Chocó Pacífico. |
 | `imagenes/interior-lectura.jpg` | Imagen (`1248×832`) | Espacio interior de lectura con iluminación LED alimentada por energía solar. |
 | `imagenes/pack-recompensas.jpg` | Imagen (`1248×832`) | Lote editorial y artesanal de recompensas inspirado en el Chocó. |
@@ -96,12 +99,12 @@ flowchart TD
 - El logotipo geométrico `imagenes/emblema-sol.svg` tiene `alt=""` porque cumple una función estrictamente decorativa junto al nombre de la plataforma en texto.
 - Como elemento multimedia se integró un **`<iframe>` de OpenStreetMap** con coordenadas reales de **Nuquí, Chocó** (`5.6915° N, 77.2718° O`). Se prefirió un mapa interactivo frente a un vídeo externo para ofrecer información geográfica útil del proyecto, evitar dependencias de reproductores que pueden desaparecer y añadir `<title>`, `loading="lazy"` y un enlace alternativo de acceso directo dentro de `<figcaption>`.
 
-### Elementos semánticos adicionales y ausencia de CSS/JS
+### Elementos semánticos adicionales y separación de estilos
 - Se emplearon `<figure>` y `<figcaption>` para asociar descripciones visibles a imágenes y al mapa.
 - Se usó `<time datetime="...">` para fechas de novedades, cierre e hitos de la hoja de ruta.
 - Se utilizó `<details>` y `<summary>` en las preguntas frecuentes de `aporta.html` porque ofrece contenido desplegable nativo sin necesidad de JavaScript.
 - Se incorporó `<dl>`/`<dt>`/`<dd>` en `index.html` para pares clave-valor del estado de recaudación y `<address>` en el pie de página para los datos de contacto.
-- **No existe ni una línea de CSS ni de JavaScript** (`<style>`, `style=""`, `<link rel="stylesheet">`, `<script>` o atributos `on*`).
+- **Sin JavaScript y con separación estricta entre contenido y presentación:** no existen `<script>`, manejadores `on*`, etiquetas `<style>` ni atributos `style=""`. Toda la presentación visual básica reside en `estilos.css`, enlazado desde `<head>`, de modo que puede retirarse comentando una sola línea si se desea inspeccionar el HTML puro.
 
 ---
 
